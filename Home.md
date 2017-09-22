@@ -2,7 +2,7 @@
 
 ## Installation and configuration
 1. Go to https://chrome.google.com/webstore/detail/sccd-change-helper/hnjcmodbdagliljmdpecfefdeoembnko and click
-
+![Add to Chrome](https://github.com/fatalwall/SCCD-Change-Helper/blob/master/Wiki-Images/Add_to_Chrome.png)
 2. Go to the Extension page
 3. Scroll down to SCCD Change Helper
 4. Click Options
