@@ -1,0 +1,14 @@
+# SCCD Change Helper
+
+## Installation and configuration
+1. Go to https://chrome.google.com/webstore/detail/sccd-change-helper/hnjcmodbdagliljmdpecfefdeoembnko and click
+
+2. Go to the Extension page
+3. Scroll down to SCCD Change Helper
+4. Click Options
+5. Enter in the URL for your SCCD installation and adjust other options as applicable
+
+## Usage
+1. You can now launch SCCD by clicking on the extensions icon (clipboard with wrench) located in the upper right corner of your browser
+2. When you open a Change record you will find a new envelope icon on the control bar. This will alert you to an error when you click it if the change owner’s user id is not an email address.
+3.If the change is in Authorize, waiting for implementation, or in progress you will also have access to a calendar icon which will download an ICS file to help make tracking change activity easier.
